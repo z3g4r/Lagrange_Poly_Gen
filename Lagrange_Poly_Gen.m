@@ -58,7 +58,7 @@ while i < liczba_zestawow
 end
 
 if i < liczba_zestawow
-    warning('Nie udalo sie wygenerowac zadane liczby zestawow');
+    warning('Nie udalo sie wygenerowac zadanej liczby zestawow');
 end
 
 disp('Wygenerowane poprawne zestawy punktów:');
